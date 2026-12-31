@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Header painting</title>
+<style>body{margin:0;background:#faf8f3}canvas{display:block}</style>
+<div id="painting"></div>
+<script src="vendor/p5-2.3.2.min.js"></script>
+<script src="vendor/p5.brush-2.2.1.js"></script>
+<script src="common.js"></script>
+<script src="berlin.js"></script>
+<script>
+  // index.html?sketch=strata&seed=11
+  const name = (Q.get('sketch') || 'strata').replace(/[^a-z-]/g, '');
+  document.write(`<script src="${name}.js"><\/script>`);
+</script>

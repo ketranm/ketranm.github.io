@@ -1,0 +1,45 @@
+---
+layout: page
+---
+
+<div class="publications-source">
+  {{ content }}
+</div>
+
+{% assign years = site.data.publications | group_by: 'year' | sort: 'name' | reverse %}
+{% for year in years %}
+  <section class="publication-year" aria-labelledby="publications-{{ year.name }}">
+    <h2 id="publications-{{ year.name }}">{{ year.name }}</h2>
+    <ul class="publication-list">
+      {% for paper in year.items %}
+        <li class="publication">
+          <h3 class="publication-title">
+            <a href="{{ paper.url | relative_url | escape }}">{{ paper.title | escape }}</a>
+          </h3>
+          <p class="publication-authors">
+            {%- for author in paper.authors -%}
+              {%- unless forloop.first %}, {% endunless -%}
+              {%- if author == site.author.name -%}
+                <strong>{{ author | escape }}</strong>
+              {%- else -%}
+                {{ author | escape }}
+              {%- endif -%}
+            {%- endfor -%}
+          </p>
+          <p class="publication-meta">
+            <span>{{ paper.venue | escape }}</span>
+            {% if paper.note %}
+              <span class="publication-note">{{ paper.note | escape }}</span>
+            {% endif %}
+            {% if paper.code %}
+              <a href="{{ paper.code | relative_url | escape }}" aria-label="Code for {{ paper.title | escape }}">Code</a>
+            {% endif %}
+            {% if paper.poster %}
+              <a href="{{ paper.poster | relative_url | escape }}" aria-label="Poster for {{ paper.title | escape }}">Poster</a>
+            {% endif %}
+          </p>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}

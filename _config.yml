@@ -13,11 +13,9 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-theme: jekyll-theme-so-simple
-remote_theme: mmistakes/so-simple-theme
+theme: null # So Simple layouts and styles are checked into this repository.
 locale: en-US
-title: "np.random"
-description: "computational linguist"
+title: "Ke Tran"
 baseurl: # the subpath of your site, e.g. "/blog"
 url: "https://ketranm.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 logo: "/images/bio.jpeg"
@@ -26,10 +24,9 @@ read_time: # reading time estimates, e.g. true
 words_per_minute: # 200
 mathjax: # MathJax equations, e.g. true
 google_fonts:
-  - name: "Source Sans Pro"
-    weights: "400,400i,700,700i"
-  - name: "Lora"
-    weights: "400,400i,700,700i"
+  - name: Baskervville
+  - name: Source Sans 3
+    weights: "400,600"
 google_analytics: # Google Analytics id, e.g. "UA-NNNNNNNN-N"
 disqus:
   shortname: # Disqus shortname, e.g. "my_disqus_shortname"
@@ -43,8 +40,6 @@ liquid:
 # Build settings
 permalink: /:categories/:title/
 markdown: kramdown
-feed:
-  path: atom.xml
 
 # Pagination - https://jekyllrb.com/docs/pagination/
 # paginate: 10
@@ -72,7 +67,6 @@ search_full_content: false # can have performance implications for large sites
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
-  - jekyll-feed
   - jekyll-paginate
 
 # Front Matter Defaults
@@ -82,7 +76,7 @@ plugins:
 author:
   name: Ke Tran
   picture: images/bio-photo.png
-  email: ketranmanh@gmail.com
+  email: trnke@amazon.de
   twitter: ketran
   links:
     - title: Twitter
@@ -100,6 +94,9 @@ footer_links:
   - title: GitHub
     url: https://github.com/ketranm
     icon: fab fa-github-square
-  - title: Feed
-    url: atom.xml
-    icon: fas fa-rss-square
+  - title: Email
+    url: mailto:trnke@amazon.de
+    icon: fas fa-envelope-square
+  - title: LinkedIn
+    url: https://www.linkedin.com/in/ketran/
+    icon: fab fa-linkedin

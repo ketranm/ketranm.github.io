@@ -1,0 +1,96 @@
+.layout--publications {
+  .page-title {
+    margin-bottom: 0.25rem;
+    font-size: clamp(28px, 3vw, 32px);
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+  }
+
+  .page-wrapper a {
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+}
+
+.publications-source {
+  color: $muted-text-color;
+  font-size: 0.9rem;
+}
+
+.publication-year {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.65rem;
+  padding: 1.05rem 0 1.25rem;
+  border-top: 1px solid $border-color;
+
+  @include breakpoint($medium) {
+    grid-template-columns: 3.2rem minmax(0, 1fr);
+    column-gap: 1rem;
+  }
+
+  h2 {
+    margin: 0;
+    color: $muted-text-color;
+    font-size: 0.86rem;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.6;
+  }
+}
+
+.publication-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.publication + .publication {
+  margin-top: 0.95rem;
+}
+
+.publication-title {
+  margin: 0 0 0.15rem;
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.37;
+
+  @include breakpoint($medium) {
+    font-size: 16px;
+  }
+
+  a {
+    color: $text-color;
+    text-decoration-color: #aeb3b2;
+
+    &:hover {
+      color: $accent-color;
+      text-decoration-color: currentColor;
+    }
+  }
+}
+
+.publication-authors {
+  margin: 0 0 0.15rem;
+  color: $muted-text-color;
+  font-size: 0.9rem;
+
+  strong {
+    font-weight: 600;
+  }
+}
+
+.publication-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.65rem;
+  margin: 0;
+  color: $muted-text-color;
+  font-size: 0.86rem;
+}
+
+.publication-note {
+  font-style: italic;
+}

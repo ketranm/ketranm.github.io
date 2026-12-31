@@ -38,8 +38,8 @@ $h6-min: ($base-font-size / $modular-scale-1) !default;
 $h6-max: ($base-font-size / $modular-scale-2) !default;
 
 /* Font Families */
-$serif-font-family: "Lora", serif !default;
-$sans-serif-font-family: "Source Sans Pro", sans-serif !default;
+$serif-font-family: "Baskervville", Georgia, serif !default;
+$sans-serif-font-family: "Source Sans 3", Arial, sans-serif !default;
 $monospace-font-family: Menlo, Consolas, Monaco, "Courier New", Courier, monospace !default;
 
 $base-font-family: $sans-serif-font-family !default;
@@ -53,13 +53,15 @@ $entry-title-weight: bold !default;
 
 /* Colors */
 $base-color: #000 !default;
-$text-color: #000 !default;
-$accent-color: #34374C !default;
-$nav-color: #fff !default;
-$background-color: #fff !default;
-$nav-background-color: #000 !default;
+$text-color: #191919 !default;
+$muted-text-color: #5d524b !default;
+$accent-color: #405765 !default;
+$slate-blue: #738b9c !default;
+$nav-color: $accent-color !default;
+$background-color: #faf8f3 !default;
+$nav-background-color: transparent !default;
 $code-background-color: tint($base-color, 95%) !default;
-$border-color: tint($base-color, 80%) !default;
+$border-color: #ded8ce !default;
 
 $primary-color: #000 !default;
 $success-color: #62c462 !default;
@@ -122,8 +124,9 @@ $main-max-width: $medium !default;
 $main-sidebar-max-width: $large !default;
 
 /* Site logo */
-$site-logo-width: 75px !default;
-$site-logo-height: 75px !default;
+$site-logo-width: 76px !default;
+$site-logo-height: 76px !default;
+$site-logo-desktop-size: 98px !default;
 
 /* Border radius */
 $border-radius: 0.25rem !default;

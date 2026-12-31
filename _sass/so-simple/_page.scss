@@ -26,11 +26,7 @@
   z-index: 1;
 
   @include breakpoint($medium) {
-    margin-top: (-1.5 * $site-logo-height) / 2;
-  }
-
-  @include breakpoint($large) {
-    margin-top: (-2 * $site-logo-height) / 2;
+    margin-top: (-1 * $site-logo-desktop-size) / 2;
   }
   
   img {
@@ -216,6 +212,14 @@
 
   .page-title {
     text-align: center;
+  }
+}
+
+.layout--home,
+.layout--publications {
+  .page-wrapper {
+    max-width: 45rem;
+    padding-inline: 1.15rem;
   }
 }
 

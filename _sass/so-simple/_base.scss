@@ -4,12 +4,16 @@
 
 html {
   @include fluid-type($min-vw, $max-vw, $min-font-size, $max-font-size);
+  background: $background-color;
 }
 
 body {
-  background: $background-color;
+  min-height: 100vh;
+  background: $background-color url("../../images/header-watercolor.webp") top center no-repeat;
+  background-size: max(100%, 48rem) clamp(12rem, 24vw, 18rem);
   color: $text-color;
-  border-top: solid 0.25em $nav-background-color;
+  font-size: 16px;
+  line-height: 1.6;
 }
 
 blockquote,
@@ -108,5 +112,10 @@ a {
 
   &:hover {
     color: shade($accent-color, 25%);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $accent-color;
+    outline-offset: 4px;
   }
 }
